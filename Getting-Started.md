@@ -99,4 +99,4 @@ Run `grunt` again:
 
 If reached this point you probably want to read about the [[anatomy of a project|Anatomy of a project]] or [[how to setup automated testing|Testing]].
 
-If you want, you can also have a look at some [[examples of *titaniumifier* in the wild|Examples]].
+If you want, you can also have a look at some [[examples of titaniumifier in the wild|Examples]].
