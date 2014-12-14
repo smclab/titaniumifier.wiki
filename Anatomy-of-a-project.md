@@ -1,3 +1,9 @@
+- [Directories and files](#directories-and-files)
+- [Grunt configuration](#grunt-configuration)
+- [Extensions to *package.json*](#extensions-to-packagejson)
+  - [Naming and defaults](#naming-and-defaults)
+  - [Dependencies to native modules](#dependencies-to-native-modules)
+
 ### Directories and files
 
 A *titaniumified* project has at least the following files:
@@ -35,7 +41,7 @@ grunt.loadNpmTasks('grunt-titaniumifier');
 
 There’s not a lot to be configured because most of the work is done by the `package.json` file.
 
-### Extensions to `package.json`
+### Extensions to *package.json*
 
 The `package.json` is the location for all the required metadata of the package. Titaniumifier extends the original fields set. The following is an example that uses all the available fields that are relevant to *titaniumifier*. Execute `npm help package.json` to have a better explanation of the standard fields.
 
