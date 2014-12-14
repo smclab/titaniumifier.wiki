@@ -2,7 +2,9 @@
 
 Welcome to the **titaniumifier**, the build tool to author high quality **Titanium SDK modules** with all the power of **npm**.
 
-##### [[Getting Started]] • [[Anatomy of a project]] • [[Testing]] • [[Distribution]] • [[Examples]]
+[[Getting Started]] • [[Anatomy of a project]] • [[Testing]] • [[Distribution]] • [[Examples]]
+
+- - -
 
 ## Introduction
 
