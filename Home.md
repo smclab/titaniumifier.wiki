@@ -2,3 +2,16 @@
 
 Welcome to the **titaniumifier**, the build tool to author high quality **Titanium SDK modules** with all the power of **npm**.
 
+## Getting started
+
+*Titaniumifier* is a tool which converts a **CommonJS package** into a **Titanium SDK CommonJS module**.
+
+It does this by using a static analysis tool ([`browserify`](https://github.com/substack/node-browserify)) to identify the dependency graph of your package and bundling it into a single zipfile, perfect to be installed through Titanium Studio or [`gitTio`](http://gitt.io/).
+
+- A ***CommonJS package*** is a standard way of defining a distributable package. Its most known user is *Node.js* and its powerful repository, [*npm*](https://www.npmjs.org/). The definition of the package resides in the `package.json` file in the root of the project.
+
+  It can have **multiple files** and **depend on other packages**.
+
+- A ***Titanium SDK CommonJS module*** instead is just a zipfile with a `manifest` file which contains the metadata of the module and a `<module id>.js` file which is the actual module.
+
+  It’s a **single file architecture**, with **no dependency management**.
