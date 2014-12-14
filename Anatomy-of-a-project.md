@@ -120,7 +120,7 @@ The `package.json` is the location for all the required metadata of the package.
 
 The field `nativeDependencies` can be used exactly like the other `*Dependencies` fields, with the form `{ "module name": "version range" }` but works with **Titanium SDK modules**.
 
-You can for example declare a dependency other @mpociot’s `de.marcelpociot.circularprogress` like this:
+You can for example declare a dependency over [@mpociot](https://github.com/mpociot/)’s [TiCircularProgress](https://github.com/mpociot/TiCircularProgress) like this:
 
 ```js
 {
