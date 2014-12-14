@@ -1,8 +1,12 @@
+### Requirements
+
 You need to have [*Node.js* and *npm*](http://nodejs.org/) installed to follow this mini-guide, but you already have if you have the Titanium SDK environment set up.
 
 If you never used it, you need to install the Command Line Interface for [Grunt](http://gruntjs.com/), the JavaScript Task Runner:
 
     $ [sudo] npm install --global grunt-cli
+
+### Quickstart
 
 Create your project directory:
 
@@ -90,3 +94,9 @@ Run `grunt` again:
     >> Module zip written in /path/to/my-awesome-thing
 
 :tada: **Awesome!** You now have a titaniumified package as `my-awesome-thing-commonjs-1.0.0.zip` in your project root directory!
+
+### What’s next?
+
+If reached this point you probably want to read about the [[anatomy of a project|Anatomy of a project]] or [[how to setup automated testing|Testing]].
+
+If you want, you can also have a look at some [[examples of *titaniumifier* in the wild|Examples]].
