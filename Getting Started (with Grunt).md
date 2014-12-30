@@ -1,3 +1,5 @@
+If you don’t want to use Grunt, see [[Getting Started]].
+
 ### Requirements
 
 You need to have [*Node.js* and *npm*](http://nodejs.org/) installed to follow this mini-guide, but you already have if you have the Titanium SDK environment set up.
