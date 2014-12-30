@@ -44,11 +44,16 @@ module.exports.shout = function (s) {
 
 And finally launch titaniumifier:
 
-    # --in is the directory where *package.json* is
-    # --out is where you want your zipfile written to
+    # --in is the directory where *package.json* is (defaults to `.`)
+    # --out is where you want your zipfile written to (defaults to `.`)
     $ titaniumifier --in . --out .
 
 But we get an error!
+
+     ℹ  working on '/path/to/my-awesome-thing'
+     ℹ  will write in '/path/to/my-awesome-thing'
+
+     ✖  errors!
 
     Fatal error: No `guid` found. Here’s one for you: 946f6eea-6afd-0508-0854-518c1150dc3b
 
