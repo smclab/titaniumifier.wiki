@@ -74,3 +74,24 @@ To make the substitution work use the following form in your *package.json* file
   }
 }
 ```
+
+If you want to shim it locally then you can also do this:
+
+```json
+{
+  "name": "my-module",
+  "dependencies": {
+    "a-node-only-dep": "*"
+  },
+  "titaniumifier": {
+    "a-node-only-dep": "./path/to/a/local/shim"
+  }
+}
+```
+
+```js
+// ./path/to/a/local/shim.js
+module.exports = function () {
+  return Titanium.Platform.architecture;
+};
+```
