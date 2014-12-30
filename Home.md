@@ -19,3 +19,5 @@ It does this by using a static analysis tool ([`browserify`](https://github.com/
 - A ***Titanium SDK CommonJS module*** instead is just a zipfile with a `manifest` file which contains the metadata of the module and a `<module id>.js` file which is the actual module.
 
   It’s a **single file architecture**, with **no dependency management**.
+
+*Titaniumifier* is a bridge between this two different architectures.
