@@ -1,8 +1,10 @@
 <p align="center"><img width="256" height="256" src="https://cdn.mediacru.sh/7/725SJxukZKkC.svg"></p>
 
-Welcome to the **titaniumifier**, the build tool to author high quality **Titanium SDK modules** with all the power of **npm**.
+<p align="center">Welcome to the <strong>titaniumifier</strong>, the build tool to author high quality <strong>Titanium SDK modules</strong> with all the power of <strong>npm</strong>.</p>
 
-[[Getting Started]] • [[Recipes]] • [[Anatomy of a project]] • [[Testing]] • [[Distribution]] • [[Examples]] • [[Node API]]
+- - -
+
+#### [[Getting Started]] • [[Recipes]] • [[Anatomy of a project]] • [[Testing]] • [[Distribution]] • [[Examples]] • [[Node API]]
 
 - - -
 
