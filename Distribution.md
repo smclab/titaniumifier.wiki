@@ -3,16 +3,30 @@
 The smartest idea is using GitHub releases. Just `git tag` your version when you bump it and place the resulting zipfile as an attachment to the release. Remember to [follow semver](http://semver.org/)!
 
 ```sh
-$ vi package.json               # bump your version, e.g. to 1.0.3
-$ git add package.json          # the commit should contain only this change
-$ git commit -m "Version bump"  # commit the change
-$ git tag 1.0.3                 # create a tag for this specific version
-$ git push origin master 1.0.3  # push both the master branch and the version tag
-$ npm publish                   # publish it on npm
+# bump your version, e.g. to 1.0.3
+$ vi package.json
 
-# if you’re lazy, and on OS X, open the new release page on GH with this command:
+# commit the change
+$ git add package.json
+$ git commit -m "Version bump"
+
+# create a tag for this specific version
+$ git tag 1.0.3
+
+# push both the master branch and the version tag (gitTio will index it)
+$ git push origin master 1.0.3
+
+# publish it on npm (if required)
+$ npm publish
+
+# build a new zipfile (this example uses Grunt)
+$ grunt titaniumifier
+
+# if you’re lazy, and on OS X, open on GitHub the form for a new
+# release, so you can attach the new zipfile
 $ open https://github.com/USERNAME/REPO/releases/new?tag=1.0.3
 ```
+
 Have a look at [how it is done for `ti-superagent`](https://github.com/smclab/ti-superagent/releases).
 
 ### Distributing through gitTio
