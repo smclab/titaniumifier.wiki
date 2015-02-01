@@ -15,11 +15,11 @@ A *titaniumified* project has at least the following files:
 
 ### Grunt configuration
 
-*Titaniumifier* requires a task runner to be used, that’s because it doesn’t have CLI yet.
-
-The `Gruntfile.js` you’ll have in your project root defines the tasks and the order they need to be run.
+*Titaniumifier* doesn’t actually require a task runner to be used, you can in fact use the `titaniumifier` CLI. Nonetheless you’re highly encouraged to use Grunt, at least place a *build.sh* file somewhere so contributors know how to build the thing! :smile:
 
 Please have a look at [Grunt’s documentation](http://gruntjs.com/getting-started) to understand how to use it.
+
+Simply put, the `Gruntfile.js` you’ll have in your project root defines the tasks and the order they need to be run to accomplish a specific goal, such as building your titaniumified package or running your test Titanium application.
 
 The part relevant to us is this:
 
