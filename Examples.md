@@ -29,3 +29,11 @@
 - Exposes itself as `nl.fokkezb.html2as` (standard extended format) on Titanium SDK.
 - Available in npm as `ti-html2as ` to be used as a dependency.
 - Used by [XP.UI](https://github.com/FokkeZB/UTiL/tree/master/xp.ui#tag-label) for Alloy to provide a polyfill between Android’s `Label#html` and iOS’ `Label#attributedString`.
+
+### [jasonkneen/RESTe](https://github.com/jasonkneen/reste)
+
+> Simple self-generating API layer for Titanium.
+
+- Self-generates methods automatically from on a single config
+- Integrate with a REST API with less code
+- Validates and warns of missing parameters
