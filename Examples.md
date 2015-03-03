@@ -1,3 +1,7 @@
+This are prominent examples of usage of *titaniumifier*.
+
+You can also explore all the [modules available through *gitTio*](http://gitt.io/search?q=subtype:titaniumifier).
+
 ### [smclab/ti-superagent](https://github.com/smclab/ti-superagent)
 
 > A porting of [@tj](https://github.com/tj)’s [superagent](https://github.com/visionmedia/superagent).
