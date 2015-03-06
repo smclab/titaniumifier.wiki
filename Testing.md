@@ -1,0 +1,1 @@
+While we build an official guide for testing your titaniumified packages, read this fantastic [Titaniumified Module Tester](https://github.com/inakiabt/ti-module-tester) guide written by [Iñaki Abete](https://github.com/inakiabt).
