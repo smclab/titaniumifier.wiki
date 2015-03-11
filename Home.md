@@ -1,4 +1,4 @@
-<p align="center"><img width="256" height="256" src="https://cdn.mediacru.sh/7/725SJxukZKkC.svg"></p>
+<p align="center"><img width="256" height="256" src="https://dl.dropboxusercontent.com/s/6xrfo94wzv37uk4/logo.svg"></p>
 
 <p align="center">Welcome to the <strong>titaniumifier</strong>, the build tool to author high quality <strong>Titanium SDK modules</strong> with all the power of <strong>npm</strong>.</p>
 
