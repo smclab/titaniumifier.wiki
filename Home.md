@@ -4,7 +4,7 @@
 
 - - -
 
-#### [[Getting Started]] • [[Recipes]] • [[Anatomy of a project]] • [[Testing]] • [[Distribution]] • [[Examples]] • [[Node API]]
+#### [[Getting Started]] • [[Recipes]] • [[Anatomy of a project]] • [[Testing]] • [[Distribution]] • [[Examples]] • [[Host mode (β)|Host mode]] • [[Node API]]
 
 - - -
 
