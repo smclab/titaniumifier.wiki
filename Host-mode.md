@@ -23,7 +23,7 @@ Given that you have a Titanium Classic named `MyAwesomeApp` you will be able to 
 cd MyAwesomeApp
 
 # Initialize an empty `package.json` file
-# (follow the instructions)
+# Follow the instructions, but be sure that `main` points to `Resources/app.js`!
 npm init
 
 # Install titaniumifier **locally**
@@ -36,6 +36,8 @@ npm install --save-dev titaniumifier
 # set it up in the `tiapp.xml`
 ./node_modules/.bin/install-titaniumifier-plugin --no-simulate
 ```
+
+Make sure that in your *package.json* the `main` property points to `Resources/app.js`!
 
 Now you can just **launch your app** through Studio or the CLI, and you’re good to go!
 
@@ -78,11 +80,13 @@ npm install --save-dev titaniumifier
 npm install --save-dev babelify
 ```
 
-then add the following in your *package.json* file:
+Modify your *package.json* file so that it looks like:
 
 ```js
 {
   "name": "MyAwesomeApp",
+  // It must point to `Resources/app.js`!
+  "main": "Resources/app.js",
   // ...
   "titaniumifier": {
     "transforms": {
