@@ -2,6 +2,12 @@ Since v1.3.4 an initial, experimental, **Host-mode** has been implemented. Simpl
 
 Also, as a bonus, **we can now run whatever *transformer* that supports `browserify`**, for example we can use `babelify` to use *Babel.js* in order to support ES2015.
 
+- - -
+:v: Do you want to see ES2015 (aka ES6) natively supported by Titanium?
+
+:punch: **Then share your thoughts on [the relative Ti.Forward discussion](https://github.com/TiForward/discuss/issues/8)!**
+- - -
+
 :warning: This is an experimental feature, so please use with caution :warning:
 
 ## Current caveats
