@@ -78,12 +78,16 @@ If you want to use ES2015 (a.k.a. ES6) in your *titaniumified* app project, foll
 ```bash
 # Install the plugin (same as before)
 cd MyAwesomeApp
+
+# Create a package.json
 npm init
+
+# Setup the plugin
 npm install --save-dev titaniumifier
 ./node_modules/.bin/install-titaniumifier-plugin --no-simulate
 
 # Install `babelify` locally
-npm install --save-dev babelify
+npm install --save-dev babelify babel-runtime
 ```
 
 Modify your *package.json* file so that it looks like:
@@ -97,7 +101,8 @@ Modify your *package.json* file so that it looks like:
   "titaniumifier": {
     "transforms": {
       "babelify": {
-        "experimental": true
+        "stage": 2,
+        "optional": [ "runtime" ]
       }
     }
   }
