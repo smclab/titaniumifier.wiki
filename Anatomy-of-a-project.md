@@ -74,17 +74,25 @@ The `package.json` is the location for all the required metadata of the package.
     "guid": "xxxx-xxxx-xxxxxx-xxxxx-xxxx"
   },
 
-  // Dependencies
-  // ------------
+  // Dependencies found on gitTio
+  // ----------------------------
+
+  // I need ... on Titanium side in order to work (optional)
+  "nativeDependencies": { },
+
+  // Dependencies found on npm
+  // -------------------------
 
   // I need ... in order to work (optional)
   "dependencies": { },
-  // I need ... on Titanium side in order to work (optional)
-  "nativeDependencies": { },
   // I work with ... (optional)
   "peerDependencies": { },
   // I need ... to be built/tested (optional)
   "devDependencies": { },
+
+  // “Re-wired” Dependencies
+  // -----------------------
+
   // In the browser and Titanium SDK env instead of ... use ... (optional)
   "browser": { },
   // Only in the Titanium SDK env instead of ... use ... (optional)
