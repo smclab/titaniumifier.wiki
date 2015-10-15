@@ -28,12 +28,11 @@ grunt.initConfig({
   // here starts our configuration
   "titaniumifier": {
     // this is an arbitrary name
-    "module": {
-      files: {
-        // path/to/prj: path/to/dist
-        ".": "./dist"
-      }
-    }
+      "module": {
+        // The package is in "." and the zipfile will be written in "./dist"       
+        src: ".",
+        dest: "./dist"      
+      }    
   }
 });
 grunt.loadNpmTasks('grunt-titaniumifier');
