@@ -43,10 +43,9 @@ module.exports = function (grunt) {
     // Our task will be executed with `titaniumifier:module`
     "titaniumifier": {
       "module": {
-        files: {
-          // The package is in "." and the zipfile will be written in "."
-          ".": "."
-        }
+        // The package is in "." and the zipfile will be written in "."       
+        src: ".",
+        dest: "."      
       }
     }
   });
